@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Rod 👋
 
-<!--
-**rodtavakoli/rodtavakoli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a data analyst, machine learning practitioner, and co-founder of **Forkcast**, a forecasting and analytics platform for restaurants. I build data pipelines, forecasting models, and dashboards that help businesses turn raw data into actionable decisions.
 
-Here are some ideas to get you started:
+My background blends CS, analytics, and entrepreneurship as I’ve built ETL pipelines, automated Power BI dashboards, ML forecasting tools, and efficient CLI utilities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔭 What I'm Working On
+- **Forkcast SaaS** — ML-driven ingredient & revenue forecasting for restaurants  
+- **Data Engineering** — PostgreSQL modeling, ETL automation, CSV normalization  
+- **Machine Learning Projects** — classification, regression, forecasting models  
+- **CLI Tools** — parsing, automation, workflow acceleration  
+
+---
+
+## 🛠️ Tech & Tools
+**Languages:** Python, SQL, PostgreSQL  
+**Data:** Pandas, NumPy, scikit-learn, Power BI, DAX  
+**Engineering:** ETL pipelines, REST APIs, Git, Jupyter, Regex  
+**Other:** Forecasting models, dashboarding, data modeling  
+
+---
+
+## 📌 Featured Work (more coming soon)
+- Forkcast: Restaurant forecasting platform  
+- Data Analysis Project  
+- ML Classification/Regression Model  
+- Parsing CLI Tool (Python)
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://linkedin.com/in/rod-tavakoli  
+- Email: **rodktav@gmail.com**  
+
+---
+
+*More projects coming soon as I continue uploading academic, ML, and side projects.*
+
